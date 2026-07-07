@@ -1,0 +1,9 @@
+android.keystore
+KEYSTORE_SECRETS.local.txt
+_generate.js
+.gradle/
+build/
+app/build/
+local.properties
+*.iml
+.idea/
